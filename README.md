@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Adelmon
 
-**Application Developer** | Building with Java & Spring Boot
+**Application Developer** | Java & Spring Boot | SAP ABAP & Integration
 
-🌱 **Learning:** Spring Boot | Microservices | Docker | Observability  
+🌱 **Learning:** Microservices | SAP ABAP | SAP Integration Suite | Observability  
 📍 **Location:** Braga, PT  
 🌍 **Open to:** EU/Remote opportunities  
 💬 **Languages:** 🇬🇧 EN • 🇵🇹 PT • 🇫🇷 FR  
@@ -50,9 +50,26 @@ A cinematic learning experience for beginners. Episodio-based curriculum with ha
 
 ---
 
+## 🟦 SAP ABAP Development
+
+Alongside Java backend development, I'm building a second specialization in SAP development and enterprise integration.
+
+- 🎓 Completed **SAP ABAP Academy — 70 hours** in October 2026
+- 🛠️ Hands-on practice with **SAP GUI 7.7**, **Eclipse ADT** and an SAP DEV environment
+- 🧱 Created ABAP Dictionary objects: domains, data elements and custom tables
+- 🗂️ Configured table maintenance and worked with **SM30**
+- 🖥️ Practised Module Pool/Dynpro fundamentals through custom screens and programs
+- 🔎 Current focus: Open SQL, debugging, ABAP Objects, ABAP Unit, ATC and Clean ABAP
+
+📜 **Training credential:** SAP ABAP Academy — 70 Hours, issued by WISE ID  
+📂 **Learning repository:** [sap-cert-prep](https://github.com/adelmonsouza/sap-cert-prep)
+
+---
+
 ## 🧠 What I'm Focusing On
 
 - **Architecture:** Clean Architecture, DDD essentials, Microservices patterns
+- **SAP:** ABAP Objects, Open SQL, ABAP Unit, ATC, Clean ABAP and Integration Suite fundamentals
 - **Observability:** Prometheus, Grafana, ELK stack, distributed tracing
 - **DevOps:** Docker, CI/CD pipelines, infrastructure as code
 - **Testing:** JUnit 5, Testcontainers, integration testing strategies
@@ -61,7 +78,7 @@ A cinematic learning experience for beginners. Episodio-based curriculum with ha
 
 ## 🧰 Toolbox
 
-`Java 21` · `Spring Boot` · `Maven` · `Hibernate` · `PostgreSQL` · `Docker` · `JUnit 5` · `Testcontainers` · `Swagger` · `GitHub Actions` · `React` · `Prometheus` · `Grafana` · `Kafka` · `Redis`
+`Java 21` · `Spring Boot` · `Maven` · `Hibernate` · `PostgreSQL` · `Docker` · `JUnit 5` · `Testcontainers` · `Swagger` · `GitHub Actions` · `React` · `Prometheus` · `Grafana` · `Kafka` · `Redis` · `SAP GUI` · `Eclipse ADT` · `ABAP Dictionary` · `Open SQL`
 
 ---
 
